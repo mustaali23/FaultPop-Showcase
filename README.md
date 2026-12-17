@@ -4,19 +4,25 @@
 
 [Launch FaultPop](https://faultpop.com/) · [Try the GPU puzzle](https://faultpop.com/showcase/#demo) · [Project overview and worked example (PDF)](FaultPop.pdf) · [Mobile view](stream.png) · [Hard labs](hard.png)
 
-![Signal Flip and the first three labs in the FaultPop library](library.png)
+![Daily challenge, friend races and topic filters above the first three labs](library.png)
 
 ## Why I built it
 
 I wanted a way to practice the moment between understanding a formula and diagnosing a real problem. A failing board, a frozen video and a slow service all give you something to investigate. In FaultPop you can change one setting, compare the readings and explain why the fix worked. A second task tests that explanation under a different constraint.
 
-**35 labs** · **18 coding problems** · **15 four-lab missions** · **1,200 daily configurations**
+**35 labs** · **42 interview cases** · **18 coding problems** · **15 guided missions** · **1,200 daily configurations**
 
-## Try a coding interview
+## Try an engineering interview
 
-[Open Interview practice](https://faultpop.com/interview/) and start with Thermal Trip. A chip reports one temperature per second. Find its longest run at or above a limit, including a run that ends on the final reading. Write JavaScript, test a custom input and submit against unseen cases. Then compare your algorithm with a worked solution or take a timed two-problem mock.
+[Choose a role](https://faultpop.com/interview/) in electrical engineering, software engineering, data center operations, embedded systems, machine learning, computer hardware or site reliability. Each track has six cases, worked answers and a timed mock.
 
-The runner uses QuickJS compiled to WebAssembly inside a Web Worker. Each test gets a clean runtime with time and memory limits. Code and drafts stay in the browser.
+In **One unit unavailable**, a data center has a 400 kW heat load and four cooling units rated at 150 kW each. How much more heat can the room handle if one unit fails? After you calculate the margin, explain what could make your estimate too optimistic.
+
+In **Coding problems**, try **Thermal Trip**. A chip reports one temperature per second. Find the longest run at or above a limit, including a run that ends on the final reading.
+
+- Run JavaScript or Python in the browser with QuickJS or MicroPython. Both run in isolated Web Workers using WebAssembly.
+- For C, C++ or Java, download your solution with the tests, run it on your computer and paste the final result line back into FaultPop. Imported results count toward personal practice and mocks only.
+- Switch languages without losing your draft. Compare your answer with a reference implementation in the same language.
 
 ## Start with a small experiment
 
@@ -28,9 +34,9 @@ The runner uses QuickJS compiled to WebAssembly inside a Web Worker. Each test g
 | [Fit a model](https://faultpop.com/labs/fit/) and inspect its errors | Does the model still work on unseen data? |
 | [Select slow requests in SQL](https://faultpop.com/labs/query/) | Which index reduces the work done by the database? |
 
-Each topic progresses from Beginner to Hard, with workplace problems in the same sequence. In guided labs the controls generate a simulated trace. In the two introductory programming labs, a complete program can also be copied into a local development environment.
+Labs are sorted from easiest to hardest within each topic. Workplace problems appear alongside the concepts they use. In guided labs the controls generate a simulated trace. In the two introductory programming labs, a complete program can also be copied into a local development environment.
 
-[Try the daily race](https://faultpop.com/daily/?race=1). Practice and competition use different versions of the same topic. Each account has one timed run per UTC date. The server ranks fewer submitted checks first, then faster times. A player can share a result link to challenge a friend.
+[Try the daily race](https://faultpop.com/daily/?race=1). Practice and competition use different versions of the same topic. Each account has one timed run per UTC date. The server ranks fewer submitted checks first, then faster times. Use **Race a friend** to share a link. Sign in with email and password to create an invite-only group. Members can compare daily results on a group board. Ranked finishes also appear on the public leaderboard.
 
 ## One memory request, three layouts
 
