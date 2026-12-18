@@ -12,6 +12,10 @@ I wanted a way to practice the moment between understanding a formula and diagno
 
 **35 labs** · **42 interview cases** · **18 coding problems** · **15 guided missions** · **1,200 daily configurations**
 
+## Investigate a GPU blackout
+
+[Open the incident lab](https://faultpop.com/interview/#incident). A training job stopped at 91 °C while the dashboard showed 68 °C. Scrub through the sensor history to find the first discrepancy. Fix the alert using controls or your own code. Six traces test whether it catches sustained heat without overreacting to brief spikes. Copy an incident report explaining the result.
+
 ## Try an engineering interview
 
 [Choose a role](https://faultpop.com/interview/) in electrical engineering, software engineering, data center operations, embedded systems, machine learning, computer hardware or site reliability. Each track has six cases, worked answers and a timed mock.
@@ -20,8 +24,8 @@ In **One unit unavailable**, a data center has a 400 kW heat load and four cooli
 
 In **Coding problems**, try **Thermal Trip**. A chip reports one temperature per second. Find the longest run at or above a limit, including a run that ends on the final reading.
 
-- Run JavaScript or Python in the browser with QuickJS or MicroPython. Both run in isolated Web Workers using WebAssembly.
-- For C, C++ or Java, download your solution with the tests, run it on your computer and paste the final result line back into FaultPop. Imported results count toward personal practice and mocks only.
+- Run JavaScript, Python, C, C++ or Java directly in a browser. QuickJS, MicroPython, Clang and javac with TeaVM execute locally in isolated workers.
+- Replay a failed test with one click, edit the input and run it again. Drafts stay on the device.
 - Switch languages without losing your draft. Compare your answer with a reference implementation in the same language.
 
 ## Start with a small experiment
